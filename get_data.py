@@ -1,14 +1,3 @@
-"""Step 1: download this project's dataset into ./data
-
-Option A, automatic (needs a free Kaggle API token):
-  1. Go to kaggle.com, then Settings, then API, then "Create New Token"
-  2. Move the downloaded kaggle.json to ~/.kaggle/kaggle.json
-  3. Run: python get_data.py
-
-Option B, manual:
-  Open https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
-  click Download, and unzip the files into a folder called "data" inside this project.
-"""
 from pathlib import Path
 
 DATASET = "mlg-ulb/creditcardfraud"

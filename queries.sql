@@ -1,10 +1,3 @@
--- Project 6: Credit Card Fraud Detection in SQL
--- Every block starting with "-- name:" is one query.
--- About the data: 284,807 card transactions over 2 days. Class = 1 means fraud.
--- V1 to V28 are hidden features (the bank anonymised them), so we can't know what they mean,
--- but we can still measure which ones separate fraud from normal transactions.
-
--- name: setup_load_transactions
 CREATE TABLE transactions AS
 SELECT
     *,

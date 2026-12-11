@@ -1,8 +1,3 @@
-"""Credit card fraud dashboard.
-
-Run with:  streamlit run app.py
-Every chart uses a named query from queries.sql.
-"""
 import plotly.express as px
 import streamlit as st
 
